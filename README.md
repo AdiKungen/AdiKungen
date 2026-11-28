@@ -105,7 +105,7 @@ Interaktywne narzędzie analityczne wspierające przejście przez kompletny cykl
 ### [Asystent Tempa Biegu - Narzędzie do kontroli i stabilizacji prędkości z wykorzystaniem GPS](https://github.com/AdiKungen/Projekt_PAM_Budny_Adrian_PAW3)
 `Kotlin` | `Android SDK (API 19–34)` | `Data Binding` | `LocationManager` | `Haptics / ToneGenerator`
 
-Aplikacja mobilna wspierająca biegaczy w utrzymaniu stałego tempa poprzez sensoryczny feedback (sygnały dźwiękowe i wibracje) bez konieczności patrzenia na ekran. Wyposażona w algorytm odrzucania anomalii i zakłóceń GPS (*anti-teleportation filter*), 3-sekundowy bufor stabilizacyjny eliminujący fałszywe alerty oraz pełną optymalizację zużycia baterii w cyklu życia aktywności.
+Aplikacja mobilna wspierająca biegaczy w utrzymaniu stałego tempa poprzez sensoryczny feedback (sygnały dźwiękowe i wibracje) bez konieczności patrzenia na ekran. Wyposażona w algorytm odrzucania anomalii i zakłóceń GPS (anti-teleportation filter), 3-sekundowy bufor stabilizacyjny eliminujący fałszywe alerty oraz pełną optymalizację zużycia baterii w cyklu życia aktywności.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdiKungen/Projekt_PAM_Budny_Adrian_PAW3/main/docs/gifs/demo.gif" alt="Asystent Tempa Biegu Demo" width="600">
