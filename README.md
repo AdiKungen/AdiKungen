@@ -27,7 +27,7 @@ Lubię eksplorować różnorodne ekosystemy technologiczne od aplikacji korporac
 
 Webowa platforma subskrypcyjna typu *pay-per-time* realizująca model czasowego licencjonowania utworów audio. System oferuje 4-stopniowy model ról (RBAC), odtwarzacz HTML5 Audio API, panel weryfikacji płatności dla pracowników oraz mechanizm automatycznego blokowania odtwarzania po upływie wykupionego limitu czasowego.
 
-**Wersja demonstracyjna (Live Demo):** [musicker.freedev.app](https://musicker.freedev.app/public) *(Konta testowe: user / user123, worker / worker123, admin / admin123)*
+**Wersja demonstracyjna (Live Demo):** [musicker.freedev.app](https://musicker.freedev.app/public) *(Konta testowe: `user / user123`, `worker / worker123`, `admin / admin123`)*
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/AdiKungen/Projekt_PBAW_Budny_Adrian_PAW3/main/docs/screenshots/home.png" alt="Musicker" width="700">
