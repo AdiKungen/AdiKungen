@@ -10,7 +10,7 @@ Lubię eksplorować różnorodne ekosystemy technologiczne od aplikacji korporac
 
 - **Języki:** Java 17+, PHP 8, JavaScript (ES6+), Python 3, SQL, Kotlin
 - **Web & Frontend:** Vue.js 3, Three.js / WebGL, HTML5/CSS3, Bootstrap 3/5, Vite
-- **Backend & Enterprise:** Jakarta EE (JSF, PrimeFaces, `EJB`, `JPA/Hibernate`), WildFly, Apache, Medoo
+- **Backend & Enterprise:** Jakarta EE (JSF, PrimeFaces, EJB, JPA/Hibernate), WildFly, Apache, Medoo
 - **Data Science & ML:** Scikit-learn, Imbalanced-learn, Pandas, NumPy, Plotly, Streamlit
 - **Bazy danych & Cloud:** MySQL / MariaDB, Google Firebase (Firestore, Auth, Hosting)
 - **Mobile & Desktop:** JavaFX 21, Scene Builder, Android SDK, Data Binding
